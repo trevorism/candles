@@ -63,7 +63,7 @@ dependencies {
     }
 
     runtimeOnly("ch.qos.logback:logback-classic")
-    implementation 'com.trevorism:micronaut-utility-beans:3.0.1'
+    implementation 'com.trevorism:micronaut-utility-beans:3.0.2'
     implementation 'com.google.cloud:google-cloud-bigquery:2.80.0'
     implementation 'com.trevorism:kraken:1.2.0'
     implementation ('com.trevorism:datastore-client:4.2.1'){
