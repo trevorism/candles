@@ -4,8 +4,10 @@ import com.google.cloud.bigquery.*
 import com.trevorism.model.Candle
 import com.trevorism.model.CandleInterval
 
+import groovy.transform.TypeChecked
 import java.util.concurrent.TimeUnit
 
+@TypeChecked
 @jakarta.inject.Singleton
 class BigQueryCandleRepository implements CandleRepository {
 
